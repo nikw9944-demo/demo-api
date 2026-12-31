@@ -10,3 +10,7 @@ def page(number: int, size: int = 10) -> list[dict]:
 
 def divide(a: float, b: float) -> float:
     return a / b
+
+
+def health() -> dict:
+    return {"ok": True}
